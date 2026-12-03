@@ -18,9 +18,10 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Arabic:wght@500&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.className += ' js';</script>
 </head>
 <body>
 
@@ -78,6 +79,7 @@
         <span class="eyebrow">Products</span>
         <h2>What we've built</h2>
       </div>
+      <div class="product-list">
       <div class="product-feature">
         <div class="product-info">
           <img src="assets/ilzami-logo-transparent.png" alt="ilzami" class="product-logo">
@@ -87,6 +89,195 @@
             <a href="https://ilzami.com" target="_blank" rel="noopener" class="product-url">ilzami.com</a>
           </div>
         </div>
+      </div>
+
+      <!-- SALFAH -->
+      <article class="product-feature salfah" id="salfah" aria-labelledby="salfah-name">
+        <div class="salfah-top">
+          <div class="product-info">
+            <div class="salfah-title">
+              <img src="assets/salfah-icon.svg" alt="" class="salfah-icon" width="64" height="64">
+              <div>
+                <h3 id="salfah-name">Salfah <span lang="ar" dir="rtl" class="salfah-ar">سالفة</span></h3>
+                <span class="salfah-tag">Private messaging for iPhone and Android</span>
+              </div>
+            </div>
+            <p>A messenger built so that only you and the people you write to can read what you send. Every message, photo, file and call is end-to-end encrypted on your phone. Our servers pass messages along but cannot read them, and keep nothing once they are delivered.</p>
+            <div class="store-badges">
+              <!-- App Store: replace APPLE_APP_ID with Salfah's numeric Apple ID from App Store Connect (App Information → Apple ID). -->
+              <a href="https://apps.apple.com/app/idAPPLE_APP_ID" target="_blank" rel="noopener" class="badge badge-apple">
+                <img src="assets/badges/app-store.svg" alt="Download Salfah on the App Store" width="144" height="48">
+              </a>
+              <a href="https://play.google.com/store/apps/details?id=net.techween.salfa" target="_blank" rel="noopener" class="badge badge-play">
+                <img src="assets/badges/google-play.png" alt="Get Salfah on Google Play" width="186" height="72">
+              </a>
+            </div>
+            <a href="salfa/legal/index.html" class="product-url">Terms, privacy and support</a>
+          </div>
+
+          <figure class="flow" aria-labelledby="flow-summary">
+            <svg class="flow-svg" viewBox="0 0 600 292" aria-hidden="true">
+              <defs>
+                <symbol id="s-lock" viewBox="0 0 12 14">
+                  <rect x="1" y="6" width="10" height="8" rx="2" fill="currentColor"/>
+                  <path d="M3.4 6V4.3a2.6 2.6 0 0 1 5.2 0V6" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                </symbol>
+                <symbol id="s-unlock" viewBox="0 0 12 14">
+                  <rect x="1" y="6" width="10" height="8" rx="2" fill="currentColor"/>
+                  <path d="M3.4 6V4.3a2.6 2.6 0 0 1 5.1-.6" fill="none" stroke="currentColor" stroke-width="1.7"/>
+                </symbol>
+              </defs>
+
+              <!-- the wire between the phones and the server -->
+              <line x1="150" y1="147" x2="230" y2="147" class="flow-wire"/>
+              <line x1="370" y1="147" x2="450" y2="147" class="flow-wire"/>
+
+              <!-- Ahmad's phone -->
+              <g transform="translate(20,20)">
+                <rect class="ph-body" width="130" height="240" rx="22"/>
+                <rect class="ph-screen" x="7" y="7" width="116" height="226" rx="16"/>
+                <rect class="ph-notch" x="47" y="12" width="36" height="7" rx="3.5"/>
+                <circle class="ph-avatar" cx="24" cy="38" r="8"/>
+                <text class="ph-name" x="37" y="41.5">Noura</text>
+                <line class="ph-rule" x1="7" y1="54" x2="123" y2="54"/>
+                <g class="msg" id="m-a-out">
+                  <rect class="b-out" x="36" y="68" width="80" height="26" rx="12"/>
+                  <text class="t-out" x="76" y="85">Dinner at 8?</text>
+                  <text class="ticks" x="116" y="105">✓</text>
+                  <g transform="translate(76,81)"><g class="seal">
+                    <circle r="11" class="seal-bg"/><use href="#s-lock" x="-5" y="-6" width="10" height="12" class="seal-ico"/>
+                  </g></g>
+                </g>
+                <g class="msg" id="m-b-in">
+                  <rect class="b-in" x="14" y="116" width="86" height="26" rx="12"/>
+                  <text class="t-in t-ar" x="57" y="133">تمام، أشوفك</text>
+                  <g transform="translate(57,129)"><g class="unseal">
+                    <circle r="11" class="seal-bg"/><use href="#s-unlock" x="-5" y="-6" width="10" height="12" class="seal-ico"/>
+                  </g></g>
+                </g>
+                <rect class="ph-compose" x="15" y="200" width="100" height="20" rx="10"/>
+              </g>
+              <text class="flow-label" x="85" y="284">Ahmad's phone</text>
+
+              <!-- the server -->
+              <g transform="translate(230,82)">
+                <rect class="srv-box" width="140" height="130" rx="16"/>
+                <text class="srv-title" x="70" y="23">Salfah server</text>
+                <line class="ph-rule" x1="0" y1="35" x2="140" y2="35"/>
+                <rect class="srv-slot" x="22" y="53" width="96" height="30" rx="15"/>
+                <text class="srv-count" id="srv-count" x="70" y="104">Waiting: 0</text>
+                <text class="srv-note" x="70" y="120">can't read · keeps nothing</text>
+              </g>
+              <text class="flow-label" x="300" y="236">Relays ciphertext only</text>
+
+              <!-- Noura's phone -->
+              <g transform="translate(450,20)">
+                <rect class="ph-body" width="130" height="240" rx="22"/>
+                <rect class="ph-screen" x="7" y="7" width="116" height="226" rx="16"/>
+                <rect class="ph-notch" x="47" y="12" width="36" height="7" rx="3.5"/>
+                <circle class="ph-avatar" cx="24" cy="38" r="8"/>
+                <text class="ph-name" x="37" y="41.5">Ahmad</text>
+                <line class="ph-rule" x1="7" y1="54" x2="123" y2="54"/>
+                <g class="msg" id="m-a-in">
+                  <rect class="b-in" x="14" y="68" width="80" height="26" rx="12"/>
+                  <text class="t-in" x="54" y="85">Dinner at 8?</text>
+                  <g transform="translate(54,81)"><g class="unseal">
+                    <circle r="11" class="seal-bg"/><use href="#s-unlock" x="-5" y="-6" width="10" height="12" class="seal-ico"/>
+                  </g></g>
+                </g>
+                <g class="msg" id="m-b-out">
+                  <rect class="b-out" x="30" y="116" width="86" height="26" rx="12"/>
+                  <text class="t-out t-ar" x="73" y="133">تمام، أشوفك</text>
+                  <text class="ticks" x="116" y="153">✓</text>
+                  <g transform="translate(73,129)"><g class="seal">
+                    <circle r="11" class="seal-bg"/><use href="#s-lock" x="-5" y="-6" width="10" height="12" class="seal-ico"/>
+                  </g></g>
+                </g>
+                <rect class="ph-compose" x="15" y="200" width="100" height="20" rx="10"/>
+              </g>
+              <text class="flow-label" x="515" y="284">Noura's phone</text>
+
+              <!-- the encrypted envelope in transit -->
+              <g class="packet" id="packet">
+                <g class="packet-in">
+                  <rect x="-42" y="-12" width="84" height="24" rx="12"/>
+                  <use href="#s-lock" x="-35" y="-6" width="10" height="12"/>
+                  <text x="7" y="3.6" id="packet-text">a7f3·9c2e</text>
+                </g>
+              </g>
+            </svg>
+            <figcaption>
+              <p class="flow-caption" aria-hidden="true"><span class="flow-dots"><i></i><i></i><i></i><i></i><i></i></span><span id="flow-text">Encrypted on the phone, unreadable on the server, deleted once delivered.</span></p>
+              <p id="flow-summary" class="visually-hidden">How Salfah delivers a message: it is encrypted on the sender's phone, the server holds only ciphertext it cannot read, only the recipient's phone can open it, and the server deletes its copy once it is delivered.</p>
+            </figcaption>
+          </figure>
+        </div>
+
+        <ul class="salfah-features">
+          <li class="feat" style="--i:0">
+            <svg class="ico ico-lock" viewBox="0 0 40 40" aria-hidden="true">
+              <path class="shackle" d="M13.5 18v-4.5a6.5 6.5 0 0 1 13 0V18"/>
+              <rect class="fill" x="9" y="18" width="22" height="16" rx="4"/>
+              <circle class="keyhole" cx="20" cy="26" r="2.2"/>
+            </svg>
+            <h4>End-to-end encrypted</h4>
+            <p>Every message, photo, file and call is encrypted on your phone. Only the people in the chat can read it.</p>
+          </li>
+          <li class="feat" style="--i:1">
+            <svg class="ico ico-tray" viewBox="0 0 40 40" aria-hidden="true">
+              <rect class="drop fill" x="13" y="5" width="14" height="9" rx="3.5"/>
+              <path d="M7 24l3.5-6h19l3.5 6v7a3 3 0 0 1-3 3H10a3 3 0 0 1-3-3z"/>
+              <path d="M7 24h7.5l2 3h7l2-3H33"/>
+            </svg>
+            <h4>Nothing kept after delivery</h4>
+            <p>Our servers delete each message the moment it is delivered. Your history lives only on your phone, in an encrypted store.</p>
+          </li>
+          <li class="feat" style="--i:2">
+            <svg class="ico ico-yes" viewBox="0 0 40 40" aria-hidden="true">
+              <circle class="fill" cx="20" cy="20" r="13"/>
+              <path class="tick" d="M13.5 20.5l4.5 4.5 8.5-9" pathLength="1"/>
+            </svg>
+            <h4>Nobody gets in without a yes</h4>
+            <p>People find you only by your exact email address or QR code. Their first contact is a request, never a message.</p>
+          </li>
+          <li class="feat" style="--i:3">
+            <svg class="ico ico-call" viewBox="0 0 40 40" aria-hidden="true">
+              <circle class="p fill" cx="12" cy="13" r="5"/>
+              <circle class="p fill" cx="28" cy="13" r="5"/>
+              <circle class="p fill" cx="12" cy="28" r="5"/>
+              <circle class="p fill" cx="28" cy="28" r="5"/>
+            </svg>
+            <h4>Calls for up to four</h4>
+            <p>Voice and video calls with up to four people, encrypted end to end. Relay every call to keep your internet address hidden.</p>
+          </li>
+          <li class="feat" style="--i:4">
+            <svg class="ico ico-timer" viewBox="0 0 40 40" aria-hidden="true">
+              <circle class="track" cx="20" cy="20" r="14"/>
+              <circle class="ring" cx="20" cy="20" r="14" pathLength="1"/>
+              <rect class="note fill" x="13" y="16" width="14" height="8" rx="3"/>
+            </svg>
+            <h4>Disappearing messages</h4>
+            <p>A timer for each chat, from 30 seconds to a week. Delete any message for everyone, at any time.</p>
+          </li>
+          <li class="feat" style="--i:5">
+            <svg class="ico ico-lang" viewBox="0 0 40 40" aria-hidden="true">
+              <text class="g-en" x="11.5" y="27">A</text>
+              <text class="g-ar" x="28" y="27">ع</text>
+            </svg>
+            <h4>Arabic and English</h4>
+            <p>The whole app works in both languages, right to left included, from the very first screen.</p>
+          </li>
+        </ul>
+
+        <ul class="salfah-extras" aria-label="Also in Salfah">
+          <li>Groups of up to 50</li>
+          <li>Files up to 100 MB</li>
+          <li>Voice notes</li>
+          <li>App lock with Face ID or fingerprint</li>
+          <li>Encrypted backups</li>
+          <li>No phone number, no ads, no tracking</li>
+        </ul>
+      </article>
       </div>
     </div>
   </section>
@@ -141,9 +332,10 @@
     <div class="footer-links">
       <a href="mailto:support@techween.net">Email</a>
       <a href="zam/legal/index.html">ZAM terms &amp; privacy</a>
-      <a href="salfa/legal/index.html">Salfa terms &amp; privacy</a>
+      <a href="salfa/legal/index.html">Salfah terms &amp; privacy</a>
       <a href="https://techween.net" target="_blank" rel="noopener">Website</a>
     </div>
+    <p class="footer-tm">Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</p>
   </div>
 </footer>
 

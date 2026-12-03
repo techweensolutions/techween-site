@@ -352,3 +352,349 @@ footer .wrap{
   section{ padding: 64px 0; }
   .hero{ padding: 48px 0 60px; }
 }
+
+/* ---------- PRODUCT LIST ---------- */
+.product-list{
+  display: grid;
+  gap: 28px;
+}
+.visually-hidden{
+  position:absolute; width:1px; height:1px; padding:0; margin:-1px;
+  overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0;
+}
+.footer-tm{
+  flex-basis: 100%;
+  margin: 6px 0 0;
+  font-size: 11.5px;
+  color: var(--ink-soft);
+  opacity: .75;
+}
+
+/* ---------- SALFAH ---------- */
+.salfah{
+  --s-lilac: #DCD5F5;
+  --s-lilac-soft: #ECE8F8;
+  --s-lilac-deep: #A99FCC;
+  --s-grape: #452D66;
+  --s-cream: #F8EFE4;
+  --s-ink: #2B1D36;
+  background:
+    radial-gradient(120% 80% at 100% 0%, rgba(220,213,245,.75) 0%, rgba(220,213,245,0) 60%),
+    var(--paper-alt);
+  overflow: hidden;
+}
+.salfah-top{
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  gap: 40px;
+  align-items: center;
+}
+.salfah-title{
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+.salfah-icon{
+  width: 64px;
+  height: 64px;
+  border-radius: 22%;
+  box-shadow: 0 6px 18px rgba(69,45,102,.22);
+  flex: none;
+}
+.salfah-title h3{
+  font-size: 30px;
+  line-height: 1.1;
+  color: var(--s-ink);
+}
+.salfah-ar{
+  font-family: 'IBM Plex Sans Arabic', 'IBM Plex Sans', sans-serif;
+  font-weight: 500;
+  font-size: 22px;
+  color: var(--s-lilac-deep);
+  margin-inline-start: 6px;
+}
+.salfah-tag{
+  display: block;
+  margin-top: 4px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--s-grape);
+}
+
+/* store badges: the official artwork, unaltered; Play's PNG carries its own margin */
+.store-badges{
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px 18px;
+  margin-bottom: 22px;
+}
+.badge{
+  display: inline-block;
+  line-height: 0;
+  border-radius: 9px;
+  transition: transform .2s ease;
+}
+.badge:hover{ transform: translateY(-2px); }
+.badge:focus-visible{ outline: 2px solid var(--s-grape); outline-offset: 3px; }
+.badge-apple img{ height: 48px; width: auto; }
+.badge-play{ margin: -12px -12px; }
+.badge-play img{ height: 72px; width: auto; }
+
+/* ---------- SALFAH: the message flow ---------- */
+.flow{
+  margin: 0;
+  background: rgba(255,255,255,.72);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px 20px 16px;
+}
+.flow-svg{
+  display: block;
+  width: 100%;
+  height: auto;
+  font-family: 'IBM Plex Sans', sans-serif;
+  overflow: visible;
+}
+.flow-wire{ stroke: var(--s-lilac-deep); stroke-width: 2; stroke-dasharray: 3 6; stroke-linecap: round; }
+.ph-body{ fill: #fff; stroke: var(--ink); stroke-width: 2; }
+.ph-screen{ fill: #FBFAFE; }
+.ph-notch{ fill: var(--ink); }
+.ph-avatar{ fill: var(--s-lilac); }
+.ph-name{ font-size: 11px; font-weight: 600; fill: var(--s-ink); }
+.ph-rule{ stroke: var(--line); stroke-width: 1; }
+.ph-compose{ fill: none; stroke: var(--line); stroke-width: 1.5; }
+.flow-label{
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10.5px;
+  fill: var(--ink-soft);
+  text-anchor: middle;
+}
+
+.b-out{ fill: var(--s-grape); }
+.b-in{ fill: var(--s-lilac-soft); }
+.t-out, .t-in{ font-size: 10.5px; text-anchor: middle; }
+.t-out{ fill: var(--s-cream); }
+.t-in{ fill: var(--s-ink); }
+.t-ar{ font-family: 'IBM Plex Sans Arabic', sans-serif; direction: rtl; unicode-bidi: plaintext; }
+.ticks{ font-size: 9px; text-anchor: end; fill: var(--ink-soft); transition: fill .3s ease; }
+.ticks.read{ fill: #6C4FB0; }
+
+.msg{
+  opacity: 0;
+  transform: translateY(6px) scale(.96);
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: opacity .45s ease, transform .45s cubic-bezier(.2,.8,.2,1);
+}
+.msg.show{ opacity: 1; transform: none; }
+.msg .t-out, .msg .t-in{ transition: opacity .35s ease, filter .35s ease; }
+.msg.sealed .t-out{ opacity: .35; filter: blur(1.5px); }
+
+.seal, .unseal{
+  opacity: 0;
+  transform: scale(.4);
+  transform-box: fill-box;
+  transform-origin: center;
+}
+.seal{ transition: opacity .3s ease, transform .35s cubic-bezier(.3,1.6,.5,1); }
+.msg.sealed .seal{ opacity: 1; transform: scale(1); }
+.seal-bg{ fill: var(--s-ink); }
+.seal-ico{ color: var(--s-cream); }
+.unseal .seal-bg{ fill: #6C4FB0; }
+.msg.opened .unseal{ animation: unseal 1.3s ease both; }
+@keyframes unseal{
+  0%{ opacity: 0; transform: scale(.4); }
+  25%{ opacity: 1; transform: scale(1.05); }
+  70%{ opacity: 1; transform: scale(1); }
+  100%{ opacity: 0; transform: scale(.8); }
+}
+
+.srv-box{ fill: #fff; stroke: var(--ink); stroke-width: 2; }
+.srv-title{ font-family: 'Space Grotesk', sans-serif; font-size: 12.5px; font-weight: 600; fill: var(--s-ink); text-anchor: middle; }
+.srv-slot{ fill: none; stroke: var(--s-lilac-deep); stroke-width: 1.5; stroke-dasharray: 4 4; }
+.srv-count{ font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; fill: var(--s-ink); text-anchor: middle; }
+.srv-count.bump{ animation: bump .6s ease; }
+@keyframes bump{ 40%{ fill: #6C4FB0; } }
+.srv-note{ font-size: 9.5px; fill: var(--ink-soft); text-anchor: middle; }
+
+.packet{ transition: transform 1.1s cubic-bezier(.65,0,.35,1); }
+.packet.instant{ transition: none; }
+.packet-in{
+  opacity: 0;
+  transform: scale(.5);
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: opacity .35s ease, transform .35s ease;
+  color: var(--s-lilac);
+}
+.packet.on .packet-in{ opacity: 1; transform: none; }
+.packet-in rect{ fill: var(--s-ink); filter: drop-shadow(0 3px 6px rgba(43,29,54,.3)); }
+.packet-in text{ font-family: 'IBM Plex Mono', monospace; font-size: 10px; fill: var(--s-lilac); text-anchor: middle; }
+
+.flow-caption{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 2.6em;
+  margin: 14px 0 0;
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--s-ink);
+}
+.flow-caption #flow-text{ transition: opacity .25s ease; }
+.flow-caption.swap #flow-text{ opacity: 0; }
+.flow-dots{ display: flex; gap: 5px; flex: none; }
+.flow-dots i{
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--s-lilac);
+  transition: background .3s ease, transform .3s ease;
+}
+.flow-dots i.on{ background: var(--s-grape); transform: scale(1.25); }
+.flow.static .flow-dots{ display: none; }
+
+/* ---------- SALFAH: features ---------- */
+.salfah-features{
+  list-style: none;
+  margin: 40px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.feat{
+  background: rgba(255,255,255,.78);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 24px 24px 22px;
+  transition: transform .25s ease, box-shadow .25s ease, opacity .6s ease;
+}
+.feat:hover{ transform: translateY(-3px); box-shadow: 0 10px 24px rgba(69,45,102,.10); }
+.feat h4{
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 16.5px;
+  font-weight: 600;
+  margin: 14px 0 6px;
+  color: var(--s-ink);
+}
+.feat p{ margin: 0; font-size: 14.5px; line-height: 1.6; color: var(--ink-soft); }
+
+/* reveal on scroll, only when the script runs */
+.js .feat{ opacity: 0; transform: translateY(14px); }
+.js .salfah-features.is-in .feat{
+  opacity: 1;
+  transform: none;
+  transition: transform .6s cubic-bezier(.2,.8,.2,1) calc(var(--i) * 90ms), opacity .6s ease calc(var(--i) * 90ms), box-shadow .25s ease;
+}
+.js .salfah-features.is-in .feat:hover{ transform: translateY(-3px); transition-delay: 0s; }
+
+.ico{
+  width: 40px; height: 40px;
+  display: block;
+  fill: none;
+  stroke: var(--s-grape);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  overflow: visible;
+}
+.ico .fill{ fill: var(--s-lilac); }
+.ico *{ transform-box: fill-box; transform-origin: center; animation-play-state: paused; }
+.salfah-features.is-in .ico *{ animation-play-state: running; }
+html:not(.js) .ico *{ animation-play-state: running; }
+
+/* lock: closed, opens for a moment, snaps shut */
+.ico-lock .shackle{ animation: shackle 4.5s ease-in-out infinite; }
+.ico-lock .keyhole{ fill: var(--s-grape); stroke: none; }
+@keyframes shackle{
+  0%, 55%{ transform: translateY(0); }
+  65%, 75%{ transform: translateY(-5px); }
+  85%, 100%{ transform: translateY(0); }
+}
+/* tray: a message drops in and is gone */
+.ico-tray .drop{ animation: drop 3.6s ease-in-out infinite; }
+@keyframes drop{
+  0%{ opacity: 0; transform: translateY(-4px); }
+  15%{ opacity: 1; transform: translateY(0); }
+  45%{ opacity: 1; transform: translateY(13px); }
+  65%, 100%{ opacity: 0; transform: translateY(13px); }
+}
+/* yes: the tick draws itself */
+.ico-yes .tick{ stroke-dasharray: 1; stroke-dashoffset: 0; animation: tick 3.8s ease infinite; }
+@keyframes tick{
+  0%, 12%{ stroke-dashoffset: 1; }
+  40%, 100%{ stroke-dashoffset: 0; }
+}
+/* calls: four people take turns speaking */
+.ico-call .p{ animation: talk 3.2s ease-in-out infinite; }
+.ico-call .p:nth-child(2){ animation-delay: .8s; }
+.ico-call .p:nth-child(3){ animation-delay: 1.6s; }
+.ico-call .p:nth-child(4){ animation-delay: 2.4s; }
+@keyframes talk{
+  0%, 22%, 100%{ transform: scale(1); }
+  10%{ transform: scale(1.28); fill: #C3B8EC; }
+}
+/* timer: the ring runs down and the message goes */
+.ico-timer .track{ stroke: var(--s-lilac); }
+.ico-timer .ring{ stroke-dasharray: 1; transform: rotate(-90deg); animation: ring 5s linear infinite; }
+.ico-timer .note{ animation: note 5s linear infinite; }
+@keyframes ring{
+  0%{ stroke-dashoffset: 0; }
+  80%, 100%{ stroke-dashoffset: 1; }
+}
+@keyframes note{
+  0%, 78%{ opacity: 1; transform: scale(1); }
+  88%, 100%{ opacity: 0; transform: scale(.6); }
+}
+/* languages: English and Arabic take turns in front */
+.ico-lang text{ stroke: none; fill: var(--s-grape); text-anchor: middle; }
+.ico-lang .g-en{ font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 19px; animation: lang 4s ease-in-out infinite; }
+.ico-lang .g-ar{ font-family: 'IBM Plex Sans Arabic', sans-serif; font-weight: 500; font-size: 21px; animation: lang 4s ease-in-out -2s infinite; }
+@keyframes lang{
+  0%, 40%{ opacity: 1; transform: translateY(0); }
+  50%, 90%{ opacity: .3; transform: translateY(2px); }
+  100%{ opacity: 1; transform: translateY(0); }
+}
+
+.salfah-extras{
+  list-style: none;
+  margin: 24px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.salfah-extras li{
+  font-size: 13px;
+  color: var(--s-grape);
+  background: rgba(220,213,245,.55);
+  border-radius: 999px;
+  padding: 6px 13px;
+}
+
+@media (prefers-reduced-motion: reduce){
+  .ico *{ animation: none !important; }
+  .js .feat{ opacity: 1; transform: none; }
+}
+
+@media (max-width: 960px){
+  .salfah-top{ grid-template-columns: 1fr; gap: 32px; }
+  .salfah-features{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 860px){
+  .product-feature{ padding: 30px 22px; }
+}
+@media (max-width: 560px){
+  .salfah-features{ grid-template-columns: 1fr; }
+  .flow{ padding: 14px 6px 12px; margin-inline: -14px; }
+  .flow-svg .flow-label{ font-size: 15px; }
+  .flow-svg .ph-name{ font-size: 13px; }
+  .flow-svg .srv-title{ font-size: 15px; }
+  .flow-svg .srv-count{ font-size: 13px; }
+  .flow-svg .srv-note{ display: none; }
+  .flow-caption{ font-size: 13px; }
+  .salfah-title h3{ font-size: 26px; }
+}
