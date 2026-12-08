@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZAM payment network — Techween</title>
+<meta name="description" content="ZAM is a payment network for Kuwait, built and operated by Techween: customers pay from their bank card with their phone, merchants take payments on a phone or tablet, and the customer's own bank approves every payment.">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="../assets/favicon-512.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+
+<meta property="og:title" content="ZAM payment network — Techween">
+<meta property="og:description" content="Pay from your bank card with your phone. Take payments on a phone or tablet. Every payment approved by the customer's own bank.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://techween.net/zam/">
+<meta property="og:image" content="https://techween.net/assets/zam/zam-service.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../style.css?v=20261208">
+<link rel="stylesheet" href="zam.css?v=20261208">
+</head>
+<body class="zam">
+
+<header>
+  <nav class="wrap">
+    <a href="../" class="brand">
+      <img src="../assets/techween-logo-transparent.png" alt="Techween Integrated Computer Solutions" class="brand-logo">
+    </a>
+    <ul class="nav-links">
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#value">Who it serves</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#apps">Apps</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Talk to us</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="z-hero">
+    <div class="wrap z-hero-grid">
+      <div>
+        <span class="z-mark" role="img" aria-label="ZAM">
+          <svg viewBox="0 0 134 44" width="134" height="44" aria-hidden="true">
+            <polygon class="z-slash" points="8,40 19,4 27,4 16,40"/>
+            <polygon class="z-slash" points="22,40 33,4 41,4 30,40"/>
+            <text class="z-word" x="45" y="39" font-size="42">ZAM</text>
+          </svg>
+        </span>
+        <span class="eyebrow" style="display:block;margin-top:18px">A payment network for Kuwait</span>
+        <h1>Pay from your bank card with your phone. Approved by your own bank.</h1>
+        <p class="lede">ZAM connects banks, merchants and their customers in one payment loop. The customer approves on their phone, their bank's core banking system decides, and the merchant sees the result on the till in seconds. No card numbers change hands and no terminal hardware is needed. Techween builds and operates ZAM for the banks that join it.</p>
+        <div class="z-cta">
+          <a href="#apps" class="btn-primary">Get the apps</a>
+          <a href="#value" class="product-url">What ZAM offers each party</a>
+        </div>
+      </div>
+      <div class="z-icons" aria-hidden="true">
+        <img src="../assets/zam/zam-cards.png" alt="" width="128" height="128">
+        <img src="../assets/zam/zam-pos.png" alt="" width="128" height="128">
+        <img src="../assets/zam/zam-screen.png" alt="" width="128" height="128">
+        <img src="../assets/zam/zam-cards-manager.png" alt="" width="128" height="128">
+        <img src="../assets/zam/zam-pos-manager.png" alt="" width="128" height="128">
+        <img src="../assets/zam/zam-service.png" alt="" width="128" height="128">
+      </div>
+    </div>
+  </section>
+
+  <section class="section-line" style="padding:44px 0">
+    <div class="wrap">
+      <ul class="z-facts">
+        <li><b>The bank decides</b><span>Every payment is approved by the customer's own bank, against their own account.</span></li>
+        <li><b>No card numbers</b><span>Nothing a thief could copy passes through the shop, the till or the network.</span></li>
+        <li><b>No terminal hardware</b><span>Any phone or tablet becomes a till. Customers pay with the phone they carry.</span></li>
+        <li><b>Kuwaiti dinars</b><span>Payments in KWD, settled daily between the banks.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how" class="section-line">
+    <div class="wrap">
+      <div class="head-row">
+        <span class="eyebrow">How it works</span>
+        <h2>One payment, from the till to the bank and back</h2>
+      </div>
+      <div class="z-how">
+        <figure class="z-loop">
+          <svg viewBox="0 0 640 400" aria-hidden="true">
+            <defs>
+              <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path class="head" d="M0,0 L10,5 L0,10 z"/>
+              </marker>
+            </defs>
+
+            <!-- wires -->
+            <line class="wire" x1="505" y1="132" x2="426" y2="170" marker-end="url(#arr)"/>
+            <line class="wire-air" x1="446" y1="78" x2="196" y2="78"/>
+            <line class="wire" x1="135" y1="132" x2="214" y2="170" marker-end="url(#arr)"/>
+            <line class="wire" x1="214" y1="250" x2="135" y2="288" marker-start="url(#arr)" marker-end="url(#arr)"/>
+            <line class="wire" x1="426" y1="250" x2="505" y2="288" marker-end="url(#arr)"/>
+
+            <!-- customer -->
+            <rect class="node" x="40" y="22" width="150" height="110" rx="16"/>
+            <text class="n-role" x="115" y="52">Customer</text>
+            <text class="n-name" x="115" y="80">ZAM Cards</text>
+            <text class="n-note" x="115" y="104">approves on the phone</text>
+
+            <!-- merchant -->
+            <rect class="node" x="450" y="22" width="150" height="110" rx="16"/>
+            <text class="n-role" x="525" y="52">Merchant</text>
+            <text class="n-name" x="525" y="80">ZAM POS</text>
+            <text class="n-note" x="525" y="104">asks for the amount</text>
+
+            <text class="air-label" x="320" y="66">QR · tap · sound · code</text>
+
+            <!-- ZAM Service -->
+            <rect class="node-core" x="220" y="160" width="200" height="96" rx="16"/>
+            <text class="n-role" x="320" y="188">Operated by Techween</text>
+            <text class="n-name on-dark" x="320" y="216">ZAM Service</text>
+            <text class="n-note on-dark-soft" x="320" y="238">routes · records · reconciles</text>
+
+            <!-- issuing bank -->
+            <rect class="node" x="40" y="280" width="150" height="100" rx="16"/>
+            <text class="n-role" x="115" y="310">Issuing bank</text>
+            <text class="n-name" x="115" y="338">Core banking</text>
+            <text class="n-note" x="115" y="360">approves or declines</text>
+
+            <!-- acquiring bank -->
+            <rect class="node" x="450" y="280" width="150" height="100" rx="16"/>
+            <text class="n-role" x="525" y="310">Acquiring bank</text>
+            <text class="n-name" x="525" y="338">Settlement</text>
+            <text class="n-note" x="525" y="360">pays the merchant</text>
+
+            <!-- step numbers -->
+            <g class="step"><circle cx="466" cy="151" r="12"/><text x="466" y="155.5">1</text></g>
+            <g class="step"><circle cx="320" cy="92" r="12"/><text x="320" y="96.5">2</text></g>
+            <g class="step"><circle cx="174" cy="151" r="12"/><text x="174" y="155.5">3</text></g>
+            <g class="step"><circle cx="174" cy="269" r="12"/><text x="174" y="273.5">4</text></g>
+            <g class="step"><circle cx="466" cy="269" r="12"/><text x="466" y="273.5">5</text></g>
+          </svg>
+        </figure>
+
+        <ol class="z-steps">
+          <li><div><h3>The merchant asks</h3><p>The cashier types the amount on ZAM POS, or the shop's cash register sends it. The till shows a payment QR code.</p></div></li>
+          <li><div><h3>The customer picks it up</h3><p>ZAM Cards takes the payment by scanning the QR, tapping the till, listening for its inaudible sound code, or typing the short code under the QR.</p></div></li>
+          <li><div><h3>The customer approves</h3><p>They check the shop and the amount and approve with Face ID, a fingerprint or their passcode. The phone signs the approval with a key that never leaves its secure hardware.</p></div></li>
+          <li><div><h3>The bank decides</h3><p>ZAM passes the signed approval to the customer's bank. The bank's own core banking system approves or declines it against the customer's account.</p></div></li>
+          <li><div><h3>The till confirms, the banks settle</h3><p>The till shows the result at once. Each payment is recorded for the acquiring bank to settle with the merchant, and the banks settle between them daily.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUE -->
+  <section id="value" class="section-line">
+    <div class="wrap">
+      <div class="head-row">
+        <span class="eyebrow">Who it serves</span>
+        <h2>What ZAM brings to each party</h2>
+      </div>
+      <div class="z-value">
+
+        <article class="z-party">
+          <span class="who">For issuing banks</span>
+          <h3>Digital cards your customers pay with today</h3>
+          <ul>
+            <li><b>Your core decides every payment.</b> ZAM holds no balances and moves no money on its own; each payment is approved by your system, against your customer's account.</li>
+            <li><b>Digital cards, no plastic.</b> Issue a card and link it to a customer's phone with a one-time code, without printing or posting anything.</li>
+            <li><b>A dedicated ZAM Issuer for your bank,</b> hosted and operated by Techween and kept apart from every other bank's.</li>
+            <li><b>Two ways to connect:</b> directly to your core, or through the ZAM Connector, which Techween installs inside your bank, with the ZAM Cards Manager app for your customers at no app-building cost.</li>
+            <li><b>Interchange income</b> on every approved payment.</li>
+          </ul>
+        </article>
+
+        <article class="z-party">
+          <span class="who">For acquiring banks</span>
+          <h3>Sign merchants without shipping terminals</h3>
+          <ul>
+            <li><b>No hardware to buy, ship or repair.</b> A merchant's own phone or tablet becomes the till.</li>
+            <li><b>A managed portal</b> for onboarding merchants, linking their tills, watching payments and reconciling settlement, run by Techween as a service.</li>
+            <li><b>Shops and online stores alike.</b> The same network takes payments at the counter and through ZAM Checkout on a merchant's website.</li>
+            <li><b>Daily settlement statements</b> and a full record of every payment, from request to settlement.</li>
+            <li><b>Merchant service fee income</b> on every payment your merchants take.</li>
+          </ul>
+        </article>
+
+        <article class="z-party">
+          <span class="who">For merchants</span>
+          <h3>A till in your pocket</h3>
+          <ul>
+            <li><b>Take payments on a phone or tablet</b> with ZAM POS. Link it once with a code from your merchant account.</li>
+            <li><b>A screen for your customers.</b> ZAM Screen shows the amount, the QR code and the approval on a display facing them.</li>
+            <li><b>Works with your cash register,</b> so an amount is never typed twice.</li>
+            <li><b>Every payment in one place,</b> with history, totals and exports to PDF or Excel, and voids protected by a manager PIN.</li>
+            <li><b>Run every till from ZAM POS Manager:</b> tills, linked devices, payments and admins, from your phone.</li>
+            <li><b>No card details to protect.</b> They never reach the till.</li>
+          </ul>
+        </article>
+
+        <article class="z-party">
+          <span class="who">For consumers</span>
+          <h3>Pay with your phone, safely</h3>
+          <ul>
+            <li><b>Your bank card on your phone.</b> ZAM Cards holds the cards your bank issues to you; money stays in your bank account.</li>
+            <li><b>Pay the way that suits you:</b> scan the QR, tap the till, let your phone hear the till's sound code, or type the code.</li>
+            <li><b>Nothing to steal.</b> There is no card number to type or leak, and every payment needs your Face ID, fingerprint or passcode.</li>
+            <li><b>Your card works on this phone only.</b> Its signing key is made inside the phone's secure hardware and never leaves it.</li>
+            <li><b>Know what happened</b> with a receipt for each payment and a notification when a shop voids one or a refund arrives. Pay from your Apple Watch too.</li>
+            <li><b>Manage your cards yourself</b> with ZAM Cards Manager, where your bank offers it: see your cards, choose the account, link a phone.</li>
+          </ul>
+        </article>
+
+        <article class="z-party z-party--reg">
+          <span class="who">For the regulator</span>
+          <h3>A domestic payment rail inside the banking system</h3>
+          <ul>
+            <li><b>Licensed banks stay in charge.</b> Every payment is authorised by the customer's bank and settled through the acquiring bank; the apps hold no money and ZAM keeps no customer balances.</li>
+            <li><b>Strong customer authentication on every payment:</b> a key held in the phone's secure hardware, unlocked by the customer's biometrics or passcode, and apps that refuse to run on modified devices.</li>
+            <li><b>A complete audit trail.</b> Every payment carries a unique, dated reference and is recorded from request to settlement, with audit rights for the banks and their regulator.</li>
+            <li><b>Less sensitive data in circulation.</b> No card numbers are used at all, and each bank's cardholder data is kept in that bank's own issuer system.</li>
+            <li><b>Kuwaiti dinars, governed by Kuwaiti law,</b> with a defined process for customer complaints and disputes.</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section-line">
+    <div class="wrap">
+      <div class="head-row">
+        <span class="eyebrow">The ZAM Service</span>
+        <h2>What runs behind the apps</h2>
+      </div>
+      <div class="z-services">
+        <div class="z-svc">
+          <img src="../assets/zam/zam-issuer.png" alt="" width="60" height="60">
+          <h3>ZAM Issuer</h3>
+          <span class="tag">For issuing banks</span>
+          <p>Issues the bank's digital cards, links them to customers' phones, checks every signed approval and asks the bank's core to decide. One dedicated instance per bank.</p>
+        </div>
+        <div class="z-svc">
+          <img src="../assets/zam/zam-acquirer.png" alt="" width="60" height="60">
+          <h3>ZAM Acquirer</h3>
+          <span class="tag">For acquiring banks</span>
+          <p>The bank and merchant portals: merchant onboarding, till links, payments, voids and refunds, settlement and reconciliation.</p>
+        </div>
+        <div class="z-svc">
+          <img src="../assets/zam/zam-connector.png" alt="" width="60" height="60">
+          <h3>ZAM Connector</h3>
+          <span class="tag">Inside the issuing bank</span>
+          <p>Installed at the bank and operated by Techween. Links ZAM cards to the bank's accounts, relays each payment to the core banking system, and serves the ZAM Cards Manager app.</p>
+        </div>
+        <div class="z-svc">
+          <svg class="z-svc-ico" viewBox="0 0 60 60" aria-hidden="true">
+            <rect width="60" height="60" rx="13" fill="#FCFCFC"/>
+            <rect x="11" y="15" width="38" height="28" rx="5" fill="#1E2D42"/>
+            <rect x="11" y="21" width="38" height="4" fill="#F2A943"/>
+            <rect x="16" y="31" width="14" height="3" rx="1.5" fill="#B9C3CF"/>
+            <circle cx="41" cy="45" r="8" fill="#F2A943"/>
+            <path d="M37.5 45l2.5 2.5 4.5-5" fill="none" stroke="#1E2D42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <h3>ZAM Checkout</h3>
+          <span class="tag">For online stores</span>
+          <p>Lets a merchant's website take ZAM payments. The shopper approves in ZAM Cards and the store is told by a signed notification.</p>
+        </div>
+      </div>
+      <div class="z-svc-umbrella">
+        <img src="../assets/zam/zam-service.png" alt="" width="56" height="56">
+        <p><b>The ZAM Service</b> is everything Techween hosts and operates for the network: the acquiring half for acquiring banks and their merchants, and the issuing half, one instance for each issuing bank. Techween runs it, keeps it updated and supports the banks on it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPS -->
+  <section id="apps" class="section-line">
+    <div class="wrap">
+      <div class="head-row">
+        <span class="eyebrow">The apps</span>
+        <h2>Download ZAM</h2>
+      </div>
+
+      <div class="z-app-group">
+        <h3>For customers</h3>
+        <div class="z-apps z-apps--two">
+          <article class="z-app">
+            <div class="z-app-head">
+              <img src="../assets/zam/zam-cards.png" alt="" width="64" height="64">
+              <div><h4>ZAM Cards</h4><span class="for">iPhone, Apple Watch and Android</span></div>
+            </div>
+            <p>The cards your bank issues to you, on your phone. Pick up a payment by QR, tap, sound or code, and approve it with Face ID, a fingerprint or your passcode.</p>
+            <div class="store-badges">
+              <a href="https://apps.apple.com/app/id6823148842" target="_blank" rel="noopener" class="badge badge-apple"><img src="../assets/badges/app-store.svg" alt="Download ZAM Cards on the App Store" width="120" height="40"></a>
+              <a href="https://play.google.com/store/apps/details?id=net.techween.zam.cards" target="_blank" rel="noopener" class="badge badge-play"><img src="../assets/badges/google-play.png" alt="Get ZAM Cards on Google Play" width="155" height="60"></a>
+            </div>
+            <a href="legal/zam-cards/terms.html" class="legal">Terms, privacy and support</a>
+          </article>
+          <article class="z-app">
+            <div class="z-app-head">
+              <img src="../assets/zam/zam-cards-manager.png" alt="" width="64" height="64">
+              <div><h4>ZAM Cards Manager</h4><span class="for">For customers of participating banks</span></div>
+            </div>
+            <p>Your bank's ZAM cards in your own hands: see your cards and their status, choose the account each card pays from, and link a phone to a card.</p>
+            <div class="store-badges">
+              <span class="z-soon">App Store: coming soon</span>
+              <a href="https://play.google.com/store/apps/details?id=net.techween.zam.cardsmanager" target="_blank" rel="noopener" class="badge badge-play"><img src="../assets/badges/google-play.png" alt="Get ZAM Cards Manager on Google Play" width="155" height="60"></a>
+            </div>
+            <a href="legal/zam-cards-manager/privacy.html" class="legal">Privacy and support</a>
+          </article>
+        </div>
+      </div>
+
+      <div class="z-app-group">
+        <h3>For merchants</h3>
+        <div class="z-apps">
+          <article class="z-app">
+            <div class="z-app-head">
+              <img src="../assets/zam/zam-pos.png" alt="" width="64" height="64">
+              <div><h4>ZAM POS</h4><span class="for">The till, on a phone or tablet</span></div>
+            </div>
+            <p>Type the amount and the customer pays. Today's payments, history, exports and voids, and register mode for your cash register.</p>
+            <div class="store-badges">
+              <a href="https://apps.apple.com/app/id6823231840" target="_blank" rel="noopener" class="badge badge-apple"><img src="../assets/badges/app-store.svg" alt="Download ZAM POS on the App Store" width="120" height="40"></a>
+              <a href="https://play.google.com/store/apps/details?id=net.techween.zam.posdevice" target="_blank" rel="noopener" class="badge badge-play"><img src="../assets/badges/google-play.png" alt="Get ZAM POS on Google Play" width="155" height="60"></a>
+            </div>
+            <a href="legal/zam-pos/terms.html" class="legal">Terms, privacy and support</a>
+          </article>
+          <article class="z-app">
+            <div class="z-app-head">
+              <img src="../assets/zam/zam-pos-manager.png" alt="" width="64" height="64">
+              <div><h4>ZAM POS Manager</h4><span class="for">For the shop's owner or manager</span></div>
+            </div>
+            <p>Every till you run in one app: their state, the devices linked to them, link codes for new tills, payments and the admins who manage them.</p>
+            <div class="store-badges">
+              <span class="z-soon">App Store: coming soon</span>
+              <a href="https://play.google.com/store/apps/details?id=net.techween.zam.posmanager" target="_blank" rel="noopener" class="badge badge-play"><img src="../assets/badges/google-play.png" alt="Get ZAM POS Manager on Google Play" width="155" height="60"></a>
+            </div>
+            <a href="legal/zam-pos-manager/terms.html" class="legal">Terms, privacy and support</a>
+          </article>
+          <article class="z-app">
+            <div class="z-app-head">
+              <img src="../assets/zam/zam-screen.png" alt="" width="64" height="64">
+              <div><h4>ZAM Screen</h4><span class="for">The display facing your customer</span></div>
+            </div>
+            <p>Pair a tablet with ZAM POS on the shop's Wi-Fi and your customers see the amount, the QR code to scan and the approval.</p>
+            <div class="store-badges">
+              <span class="z-soon">App Store: coming soon</span>
+              <a href="https://play.google.com/store/apps/details?id=net.techween.zam.posscreen" target="_blank" rel="noopener" class="badge badge-play"><img src="../assets/badges/google-play.png" alt="Get ZAM Screen on Google Play" width="155" height="60"></a>
+            </div>
+            <a href="legal/zam-screen/terms.html" class="legal">Terms, privacy and support</a>
+          </article>
+        </div>
+      </div>
+
+      <p class="z-apps-note">The apps work with banks and merchants on the ZAM network: ZAM Cards and ZAM Cards Manager need a card from a participating bank, and ZAM POS, ZAM POS Manager and ZAM Screen need a merchant account opened through a participating bank. None of the apps holds money or sells anything in the app. All terms and privacy notices, in English and Arabic: <a href="legal/index.html">ZAM terms and privacy</a>.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact z-contact">
+    <div class="wrap">
+      <span class="eyebrow">Join the network</span>
+      <h2>A bank looking to issue or acquire on ZAM? Let's talk.</h2>
+      <p class="lede">We'll walk you through the integration options, the agreements and a live demonstration of a payment from till to core banking.</p>
+      <div class="contact-row">
+        <a href="mailto:support@techween.net?subject=ZAM" class="email-link">support@techween.net</a>
+      </div>
+      <div class="contact-meta">
+        <a href="../">techween.net</a>
+        <span class="dot-sep">·</span>
+        <span>Kuwait</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-brand">
+      <svg viewBox="0 0 240 140" aria-hidden="true"><path fill="#5B6B79" d="M87.0,26.6 Q120.0,8.0 153.0,26.6 L197.0,51.4 Q230.0,70.0 197.0,88.6 L153.0,113.4 Q120.0,132.0 87.0,113.4 L43.0,88.6 Q10.0,70.0 43.0,51.4 L87.0,26.6 Z"/></svg>
+      <span>© <span id="year"></span> Techween Integrated Computer Solutions. ZAM is a Techween product. All rights reserved.</span>
+    </div>
+    <div class="footer-links">
+      <a href="../">Techween</a>
+      <a href="legal/index.html">ZAM terms &amp; privacy</a>
+      <a href="mailto:support@techween.net">Email</a>
+    </div>
+    <p class="footer-tm">Apple, the Apple logo and Apple Watch are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</p>
+  </div>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
