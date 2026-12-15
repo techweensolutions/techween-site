@@ -63,8 +63,8 @@
 .zam-home .btn-primary:hover{ background: #C9801C; }
 @media (max-width: 760px){
   .zam-home{ grid-template-columns: 1fr; }
-  .zam-home-apps{ order: -1; grid-template-columns: repeat(6, 48px); gap: 8px; }
-  .zam-home-apps img{ width: 48px; height: 48px; }
+  .zam-home-apps{ order: -1; grid-template-columns: repeat(6, minmax(0, 48px)); gap: 8px; }
+  .zam-home-apps img{ width: 100%; height: auto; }
 }
 
 /* ---------- facts strip ---------- */
