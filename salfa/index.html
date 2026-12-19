@@ -22,7 +22,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Arabic:wght@500&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="../style.css?v=20261215">
-<link rel="stylesheet" href="salfah.css?v=20261219">
+<link rel="stylesheet" href="salfah.css?v=20261219b">
 <script>document.documentElement.className += ' js';</script>
 </head>
 <body class="salfah">
@@ -423,6 +423,31 @@
     </div>
   </section>
 
+  <!-- SIGN UP -->
+  <section id="signup" class="section-line">
+    <div class="wrap sf-signup">
+      <figure class="sf-video">
+        <video id="signup-video" controls playsinline preload="none" width="1080" height="1920"
+               poster="../assets/salfah/sign-up-en.jpg" aria-label="Signing up for Salfah, step by step, recorded in the app">
+          <source src="../assets/salfah/sign-up-en.mp4" type="video/mp4">
+        </video>
+        <figcaption class="sf-video-lang">
+          <a href="../assets/salfah/sign-up-en.mp4" data-video="en" aria-current="true">English</a>
+          <a href="../assets/salfah/sign-up-ar.mp4" data-video="ar" lang="ar">العربية</a>
+        </figcaption>
+      </figure>
+      <div>
+        <div class="head-row">
+          <span class="eyebrow">Getting started</span>
+          <h2>Sign up in a minute</h2>
+        </div>
+        <p>Your email address, the 6-digit code we email you, and a PIN if you want one. No phone number.</p>
+        <p>Then tap your photo at the top of Chats to add your name on your contact card.</p>
+        <p class="sf-note"><b>Can't find the code?</b> Check your junk or spam folder. The code works for 10 minutes, and you can ask for a new one.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- DOWNLOAD -->
   <section id="download" class="section-line">
     <div class="wrap">
@@ -484,5 +509,21 @@
 </footer>
 
 <script src="../script.js?v=20261203"></script>
+<script>
+  // The sign-up video in English or Arabic, without leaving the page.
+  document.querySelectorAll('[data-video]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      var v = document.getElementById('signup-video'), l = a.dataset.video;
+      v.pause();
+      v.poster = '../assets/salfah/sign-up-' + l + '.jpg';
+      v.querySelector('source').src = '../assets/salfah/sign-up-' + l + '.mp4';
+      v.setAttribute('aria-label', l === 'ar' ? 'التسجيل في سالفة خطوة بخطوة، مسجّل من التطبيق' : 'Signing up for Salfah, step by step, recorded in the app');
+      v.load();
+      document.querySelectorAll('[data-video]').forEach(function (b) { b.removeAttribute('aria-current'); });
+      a.setAttribute('aria-current', 'true');
+    });
+  });
+</script>
 </body>
 </html>
