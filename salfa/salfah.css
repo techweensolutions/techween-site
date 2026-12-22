@@ -599,6 +599,15 @@ body.salfah .sf-privacy .head-row h2{ color: var(--s-cream); }
   padding: 6px 14px; border-radius: 999px; border: 1px solid var(--s-lilac);
 }
 .sf-video-lang a[aria-current]{ background: var(--s-grape); color: var(--s-cream); border-color: var(--s-grape); }
+.sf-videos{
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 340px));
+  justify-content: center;
+  gap: 64px;
+  margin-top: 36px;
+}
+.sf-vid h3{ margin: 22px 0 8px; font-size: 20px; color: var(--s-ink); }
+.sf-vid p{ margin: 0; font-size: 16px; line-height: 1.7; color: var(--ink-soft); }
 
 /* ---------- download ---------- */
 .sf-get{
@@ -639,6 +648,9 @@ body.salfah .sf-privacy .head-row h2{ color: var(--s-cream); }
   .sf-hero{ padding: 44px 0 60px; }
   .sf-hero-grid, .sf-how, .sf-watch, .sf-signup{ grid-template-columns: 1fr; }
   .sf-video{ width: min(320px, 100%); margin: 0 auto; }
+  .sf-videos{ grid-template-columns: minmax(0, 340px); gap: 56px; }
+  .sf-vid{ width: min(320px, 100%); margin: 0 auto; }
+  .sf-vid .sf-video{ width: 100%; }
   .sf-stage{ width: min(320px, 100%); }
   .sf-facts{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .sf-rows{ gap: 60px; margin-top: 60px; }

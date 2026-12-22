@@ -22,7 +22,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Arabic:wght@500&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="../style.css?v=20261215">
-<link rel="stylesheet" href="salfah.css?v=20261219b">
+<link rel="stylesheet" href="salfah.css?v=20261222">
 <script>document.documentElement.className += ' js';</script>
 </head>
 <body class="salfah">
@@ -428,12 +428,15 @@
     <div class="wrap sf-signup">
       <figure class="sf-video">
         <video id="signup-video" controls playsinline preload="none" width="1080" height="1920"
-               poster="../assets/salfah/sign-up-en.jpg" aria-label="Signing up for Salfah, step by step, recorded in the app">
+               poster="../assets/salfah/sign-up-en.jpg" data-base="sign-up"
+               data-label-en="Signing up for Salfah, step by step, recorded in the app"
+               data-label-ar="التسجيل في سالفة خطوة بخطوة، مسجّل من التطبيق"
+               aria-label="Signing up for Salfah, step by step, recorded in the app">
           <source src="../assets/salfah/sign-up-en.mp4" type="video/mp4">
         </video>
         <figcaption class="sf-video-lang">
-          <a href="../assets/salfah/sign-up-en.mp4" data-video="en" aria-current="true">English</a>
-          <a href="../assets/salfah/sign-up-ar.mp4" data-video="ar" lang="ar">العربية</a>
+          <a href="../assets/salfah/sign-up-en.mp4" data-video="en" data-for="signup-video" aria-current="true">English</a>
+          <a href="../assets/salfah/sign-up-ar.mp4" data-video="ar" data-for="signup-video" lang="ar">العربية</a>
         </figcaption>
       </figure>
       <div>
@@ -444,6 +447,52 @@
         <p>Your email address, the 6-digit code we email you, and a PIN if you want one. No phone number. Salfah then gives you your Salfah ID, which others add you by; only you ever see your email address.</p>
         <p>Then tap your photo at the top of Chats to add your name on your contact card.</p>
         <p class="sf-note"><b>Can't find the code?</b> Check your junk or spam folder. The code works for 10 minutes, and you can ask for a new one.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEND YOUR SALFAH ID, IN THE APP -->
+  <section id="send-id" class="section-line">
+    <div class="wrap">
+      <div class="head-row">
+        <span class="eyebrow">Recorded in the app</span>
+        <h2>Send your Salfah ID</h2>
+      </div>
+      <div class="sf-videos">
+        <article class="sf-vid">
+        <figure class="sf-video">
+          <video id="send-id-video" controls playsinline preload="none" width="1080" height="1920"
+                 poster="../assets/salfah/send-id-en.jpg" data-base="send-id"
+                 data-label-en="Sending a Salfah ID by QR image, sound, ultrasound and other apps, recorded in the app"
+                 data-label-ar="إرسال معرّف سالفة بصورة رمز QR والصوت والموجات فوق الصوتية وتطبيقات أخرى، مسجّل من التطبيق"
+                 aria-label="Sending a Salfah ID by QR image, sound, ultrasound and other apps, recorded in the app">
+            <source src="../assets/salfah/send-id-en.mp4" type="video/mp4">
+          </video>
+          <figcaption class="sf-video-lang">
+            <a href="../assets/salfah/send-id-en.mp4" data-video="en" data-for="send-id-video" aria-current="true">English</a>
+            <a href="../assets/salfah/send-id-ar.mp4" data-video="ar" data-for="send-id-video" lang="ar">العربية</a>
+          </figcaption>
+        </figure>
+          <h3>Four ways to send it</h3>
+          <p>Your contact card, then a QR image, sound, ultrasound, and a link through other apps. Whichever way, they still ask to chat, and you accept.</p>
+        </article>
+        <article class="sf-vid">
+        <figure class="sf-video">
+          <video id="id-by-sound-video" controls playsinline preload="none" width="1080" height="1920"
+                 poster="../assets/salfah/id-by-sound-en.jpg" data-base="id-by-sound"
+                 data-label-en="Two phones swapping a Salfah ID by sound, recorded in the app with its sound"
+                 data-label-ar="هاتفان يتبادلان معرّف سالفة بالصوت، مسجّل من التطبيق بصوته"
+                 aria-label="Two phones swapping a Salfah ID by sound, recorded in the app with its sound">
+            <source src="../assets/salfah/id-by-sound-en.mp4" type="video/mp4">
+          </video>
+          <figcaption class="sf-video-lang">
+            <a href="../assets/salfah/id-by-sound-en.mp4" data-video="en" data-for="id-by-sound-video" aria-current="true">English</a>
+            <a href="../assets/salfah/id-by-sound-ar.mp4" data-video="ar" data-for="id-by-sound-video" lang="ar">العربية</a>
+          </figcaption>
+        </figure>
+          <h3>Hear it: by sound</h3>
+          <p>Two phones swapping a Salfah ID by sound, with the sound as a microphone in the room heard it: the request, the Salfah ID, and the confirmation. Turn the sound on.</p>
+        </article>
       </div>
     </div>
   </section>
@@ -510,17 +559,17 @@
 
 <script src="../script.js?v=20261203"></script>
 <script>
-  // The sign-up video in English or Arabic, without leaving the page.
+  // Each video in English or Arabic, without leaving the page.
   document.querySelectorAll('[data-video]').forEach(function (a) {
     a.addEventListener('click', function (e) {
       e.preventDefault();
-      var v = document.getElementById('signup-video'), l = a.dataset.video;
+      var v = document.getElementById(a.dataset.for), l = a.dataset.video, base = v.dataset.base;
       v.pause();
-      v.poster = '../assets/salfah/sign-up-' + l + '.jpg';
-      v.querySelector('source').src = '../assets/salfah/sign-up-' + l + '.mp4';
-      v.setAttribute('aria-label', l === 'ar' ? 'التسجيل في سالفة خطوة بخطوة، مسجّل من التطبيق' : 'Signing up for Salfah, step by step, recorded in the app');
+      v.poster = '../assets/salfah/' + base + '-' + l + '.jpg';
+      v.querySelector('source').src = '../assets/salfah/' + base + '-' + l + '.mp4';
+      v.setAttribute('aria-label', v.dataset['label' + (l === 'ar' ? 'Ar' : 'En')]);
       v.load();
-      document.querySelectorAll('[data-video]').forEach(function (b) { b.removeAttribute('aria-current'); });
+      document.querySelectorAll('[data-for="' + a.dataset.for + '"]').forEach(function (b) { b.removeAttribute('aria-current'); });
       a.setAttribute('aria-current', 'true');
     });
   });
