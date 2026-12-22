@@ -606,6 +606,9 @@ body.salfah .sf-privacy .head-row h2{ color: var(--s-cream); }
   gap: 64px;
   margin-top: 36px;
 }
+.sf-jump a{ color: var(--s-grape); font-weight: 600; text-underline-offset: 3px; }
+.sf-jump a::after{ content: " \2192"; }
+[dir=rtl] .sf-jump a::after{ content: " \2190"; }
 .sf-vid h3{ margin: 22px 0 8px; font-size: 20px; color: var(--s-ink); }
 .sf-vid p{ margin: 0; font-size: 16px; line-height: 1.7; color: var(--ink-soft); }
 
