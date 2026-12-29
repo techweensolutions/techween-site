@@ -22,7 +22,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Arabic:wght@500&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="../style.css?v=20261215">
-<link rel="stylesheet" href="salfah.css?v=20261229">
+<link rel="stylesheet" href="salfah.css?v=20261229b">
 <script>document.documentElement.className += ' js';</script>
 </head>
 <body class="salfah">
@@ -432,8 +432,25 @@
         <span class="eyebrow">Getting started</span>
         <h2>Sign up in a minute</h2>
       </div>
-      <div class="sf-videos">
-        <article class="sf-vid">
+      <!-- Wide screens: the 16:9 cut. Phones: the portrait cut below. -->
+      <article class="sf-vid sf-wide sf-only-wide">
+        <figure class="sf-video sf-video--wide">
+          <video id="three-ways-wide-video" controls playsinline preload="none" width="1920" height="1080"
+                 poster="../assets/salfah/three-ways-wide-en.jpg" data-base="three-ways-wide"
+                 data-label-en="Three ways to sign up for Salfah: with Apple, with Google, or with an email address and its code, recorded in the app"
+                 data-label-ar="ثلاث طرق للتسجيل في سالفة: عبر Apple أو Google أو بالبريد الإلكتروني ورمزه، مسجّل من التطبيق"
+                 aria-label="Three ways to sign up for Salfah: with Apple, with Google, or with an email address and its code, recorded in the app">
+            <source src="../assets/salfah/three-ways-wide-en.mp4" type="video/mp4">
+          </video>
+          <figcaption class="sf-video-lang">
+            <a href="../assets/salfah/three-ways-wide-en.mp4" data-video="en" data-for="three-ways-wide-video" aria-current="true">English</a>
+            <a href="../assets/salfah/three-ways-wide-ar.mp4" data-video="ar" data-for="three-ways-wide-video" lang="ar">العربية</a>
+          </figcaption>
+        </figure>
+          <h3>Three ways to sign up</h3>
+          <p>Continue with Apple on iPhone, Continue with Google on iPhone and Android, or your email address and the 6-digit code we email you. With Apple or Google there is no code to wait for, and with Apple you can hide your email. No phone number; whichever way, no other user sees your email address.</p>
+      </article>
+        <article class="sf-vid sf-only-narrow">
         <figure class="sf-video">
           <video id="three-ways-video" controls playsinline preload="none" width="1080" height="1920"
                  poster="../assets/salfah/three-ways-en.jpg" data-base="three-ways"
@@ -450,7 +467,7 @@
           <h3>Three ways to sign up</h3>
           <p>Continue with Apple on iPhone, Continue with Google on iPhone and Android, or your email address and the 6-digit code we email you. With Apple or Google there is no code to wait for, and with Apple you can hide your email. No phone number; whichever way, no other user sees your email address.</p>
         </article>
-        <article class="sf-vid">
+      <div class="sf-signup">
         <figure class="sf-video">
           <video id="signup-video" controls playsinline preload="none" width="1080" height="1920"
                  poster="../assets/salfah/sign-up-en.jpg" data-base="sign-up"
@@ -464,10 +481,11 @@
             <a href="../assets/salfah/sign-up-ar.mp4" data-video="ar" data-for="signup-video" lang="ar">العربية</a>
           </figcaption>
         </figure>
+        <div>
           <h3>Step by step, with your email</h3>
           <p>Your email address, the 6-digit code we email you, and a PIN if you want one. Salfah then gives you your Salfah ID, which others add you by; only you ever see your email address. Then tap your photo at the top of Chats to add your name on your contact card.</p>
           <p class="sf-note"><b>Can't find the code?</b> Check your junk or spam folder. The code works for 10 minutes, and you can ask for a new one.</p>
-        </article>
+        </div>
       </div>
     </div>
   </section>

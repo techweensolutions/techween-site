@@ -567,6 +567,20 @@ body.salfah .sf-privacy .head-row h2{ color: var(--s-cream); }
 .sf-watchface:nth-child(2){ margin-top: 30px; }
 
 /* ---------- sign up ---------- */
+.sf-wide{ max-width: 880px; margin: 36px auto 0; }
+.sf-video.sf-video--wide video{ aspect-ratio: 16 / 9; border-radius: 22px; }
+.sf-only-narrow{ display: none; }
+.sf-signup{
+  display: grid;
+  grid-template-columns: minmax(0, 340px) minmax(0, 1fr);
+  gap: 64px;
+  align-items: center;
+  max-width: 880px;
+  margin: 80px auto 0;
+}
+.sf-signup h3{ margin: 0 0 8px; font-size: 20px; color: var(--s-ink); }
+.sf-signup p{ margin: 0; font-size: 16px; line-height: 1.7; color: var(--ink-soft); }
+.sf-signup .sf-note{ margin-top: 16px; font-size: 15px; line-height: 1.6; }
 .sf-note{
   background: var(--s-mist);
   border: 1px solid var(--s-lilac);
@@ -643,6 +657,11 @@ body.salfah .sf-privacy .head-row h2{ color: var(--s-cream); }
 @media (max-width: 860px){
   .sf-hero{ padding: 44px 0 60px; }
   .sf-hero-grid, .sf-how, .sf-watch{ grid-template-columns: 1fr; }
+  .sf-only-wide{ display: none; }
+  .sf-vid.sf-only-narrow{ display: block; margin: 36px auto 0; }
+  .sf-signup{ grid-template-columns: 1fr; gap: 0; margin-top: 56px; }
+  .sf-signup h3{ margin-top: 22px; }
+  .sf-signup > div{ width: min(320px, 100%); margin: 0 auto; }
   .sf-video{ width: min(320px, 100%); margin: 0 auto; }
   .sf-videos{ grid-template-columns: minmax(0, 340px); gap: 56px; }
   .sf-vid{ width: min(320px, 100%); margin: 0 auto; }
